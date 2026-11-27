@@ -16,6 +16,7 @@ from .rank_agencies import get_top_agencies
 
 AGENCIES_URL = "https://api.usaspending.gov/api/v2/references/toptier_agencies/"
 MANIFEST_PATH = DATA_DIR / "_manifest.json"
+ARCHIVE_DIR = DATA_DIR.parent / "raw_test_archive"
 
 # Politeness delay between *new* download requests (not polls -- poll_status
 # already paces itself). USAspending doesn't publish a hard rate limit, but
@@ -43,6 +44,14 @@ def year_quarters(start_year, end_year):
     for year in range(start_year, end_year + 1):
         for q_start, q_end in quarters:
             yield f"{year}-{q_start}", f"{year}-{q_end}"
+
+
+def have_file(name):
+    """True if the zip a manifest entry points at exists in raw/ or the archive."""
+    if not name:
+        return False
+    name = Path(name).name
+    return (DATA_DIR / name).exists() or (ARCHIVE_DIR / name).exists()
 
 
 def load_manifest():
@@ -77,7 +86,8 @@ def run_bulk(start_year, end_year, agency_filter=None, limit_agencies=None):
         toptier_name = agency["agency_name"]
         for start_date, end_date in year_quarters(start_year, end_year):
             key = f"{toptier_name}|{start_date}|{end_date}"
-            if key in manifest and manifest[key].get("status") == "ok":
+            if (key in manifest and manifest[key].get("status") == "ok"
+                    and have_file(manifest[key].get("file"))):
                 print(f"skip (already done): {key}")
                 continue
 

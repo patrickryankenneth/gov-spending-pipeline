@@ -1,9 +1,18 @@
 __pycache__/
 *.pyc
-data/
-*.zip
-.venv/
 *.egg-info/
 build/
 dist/
+.venv/
 *.bak
+
+# data artifacts (keep only the manifests)
+data/raw/*
+data/parquet/*
+data/clean/*
+!data/raw/_manifest.json
+!data/parquet/_ingest_manifest.json
+*.zip
+*.parquet
+*.csv
+*.jsonl

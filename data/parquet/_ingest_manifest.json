@@ -1,0 +1,706 @@
+{
+  "All_PrimeTransactions_2026-08-19_H21M25S59294950.zip": {
+    "status": "ok",
+    "rows": 0,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-19_H21M25S59_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-19_H21M26S27200398.zip": {
+    "status": "ok",
+    "rows": 0,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-19_H21M26S27_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-19_H21M26S55020133.zip": {
+    "status": "ok",
+    "rows": 0,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-19_H21M26S55_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-19_H21M27S43245939.zip": {
+    "status": "ok",
+    "rows": 0,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-19_H21M27S43_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H02M30S42627498.zip": {
+    "status": "ok",
+    "rows": 0,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H02M30S42_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H02M31S10044380.zip": {
+    "status": "ok",
+    "rows": 0,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H02M31S11_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-10-25_H17M34S45724893.zip": {
+    "status": "ok",
+    "rows": 0,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-10-25_H17M34S45_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-11-27_H17M30S39337972.zip": {
+    "status": "ok",
+    "rows": 0,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-11-27_H17M30S39_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-19_H21M33S10162955.zip": {
+    "status": "ok",
+    "rows": 1,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-19_H21M33S10_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-19_H21M35S19562606.zip": {
+    "status": "ok",
+    "rows": 1,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-19_H21M35S19_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-19_H21M34S48012757.zip": {
+    "status": "ok",
+    "rows": 1,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-19_H21M34S48_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-19_H21M33S58595326.zip": {
+    "status": "ok",
+    "rows": 2,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-19_H21M33S59_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-19_H21M32S21822149.zip": {
+    "status": "ok",
+    "rows": 2,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-19_H21M32S22_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-19_H21M31S05504317.zip": {
+    "status": "ok",
+    "rows": 8,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-19_H21M31S05_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-19_H21M31S53877902.zip": {
+    "status": "ok",
+    "rows": 9,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-19_H21M31S54_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-19_H21M30S37621865.zip": {
+    "status": "ok",
+    "rows": 14,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-19_H21M30S37_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-09-07_H22M30S06712012.zip": {
+    "status": "ok",
+    "rows": 120,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-09-07_H22M30S07_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-09-07_H22M28S30567851.zip": {
+    "status": "ok",
+    "rows": 145,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-09-07_H22M28S30_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-09-07_H22M27S42475807.zip": {
+    "status": "ok",
+    "rows": 149,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-09-07_H22M27S42_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-09-07_H22M26S54177368.zip": {
+    "status": "ok",
+    "rows": 160,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-09-07_H22M26S54_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-09-07_H22M29S18563312.zip": {
+    "status": "ok",
+    "rows": 336,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-09-07_H22M29S18_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-09-07_H22M25S15721722.zip": {
+    "status": "ok",
+    "rows": 308,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-09-07_H22M25S16_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H01M25S10455345.zip": {
+    "status": "ok",
+    "rows": 328,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H01M25S10_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-09-07_H22M24S27649056.zip": {
+    "status": "ok",
+    "rows": 464,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-09-07_H22M24S27_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H00M51S12556463.zip": {
+    "status": "ok",
+    "rows": 335,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H00M51S12_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-09-07_H22M26S03975394.zip": {
+    "status": "ok",
+    "rows": 411,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-09-07_H22M26S04_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H01M23S45928158.zip": {
+    "status": "ok",
+    "rows": 432,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H01M23S46_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H01M24S13339131.zip": {
+    "status": "ok",
+    "rows": 468,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H01M24S13_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H00M49S48497063.zip": {
+    "status": "ok",
+    "rows": 484,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H00M49S48_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H00M50S16541927.zip": {
+    "status": "ok",
+    "rows": 570,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H00M50S16_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H01M24S42574581.zip": {
+    "status": "ok",
+    "rows": 634,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H01M24S42_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-09-07_H22M33S01472853.zip": {
+    "status": "ok",
+    "rows": 791,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-09-07_H22M33S01_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H00M50S44441695.zip": {
+    "status": "ok",
+    "rows": 909,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H00M50S44_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H01M39S18715201.zip": {
+    "status": "ok",
+    "rows": 1001,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H01M39S19_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-09-07_H22M30S34371061.zip": {
+    "status": "ok",
+    "rows": 1331,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-09-07_H22M30S34_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-09-07_H22M31S24505752.zip": {
+    "status": "ok",
+    "rows": 1270,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-09-07_H22M31S24_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-09-07_H22M32S12920152.zip": {
+    "status": "ok",
+    "rows": 1316,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-09-07_H22M32S13_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H01M36S31724646.zip": {
+    "status": "ok",
+    "rows": 1252,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H01M36S32_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H01M38S29837024.zip": {
+    "status": "ok",
+    "rows": 1579,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H01M38S30_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H01M37S20257837.zip": {
+    "status": "ok",
+    "rows": 1574,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H01M37S20_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-09-07_H21M06S05724152.zip": {
+    "status": "ok",
+    "rows": 1868,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-09-07_H21M06S06_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H00M18S48291863.zip": {
+    "status": "ok",
+    "rows": 2585,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H00M18S48_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H02M27S51040957.zip": {
+    "status": "ok",
+    "rows": 2581,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H02M27S51_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H00M56S54948061.zip": {
+    "status": "ok",
+    "rows": 2000,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H00M56S55_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H02M19S45015873.zip": {
+    "status": "ok",
+    "rows": 3023,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H02M19S45_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H02M15S50927157.zip": {
+    "status": "ok",
+    "rows": 3037,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H02M15S51_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H00M15S34497935.zip": {
+    "status": "ok",
+    "rows": 3808,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H00M15S34_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H00M16S24553043.zip": {
+    "status": "ok",
+    "rows": 3856,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H00M16S24_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H02M14S58838260.zip": {
+    "status": "ok",
+    "rows": 3859,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H02M14S59_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H02M12S18675179.zip": {
+    "status": "ok",
+    "rows": 4118,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H02M12S19_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H00M51S40052414.zip": {
+    "status": "ok",
+    "rows": 2911,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H00M51S40_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H02M11S09562854.zip": {
+    "status": "ok",
+    "rows": 4142,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H02M11S09_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-09-07_H22M22S37550346.zip": {
+    "status": "ok",
+    "rows": 3653,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-09-07_H22M22S38_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H02M23S37673095.zip": {
+    "status": "ok",
+    "rows": 3926,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H02M23S38_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H00M53S10493004.zip": {
+    "status": "ok",
+    "rows": 3375,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H00M53S10_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-09-07_H21M01S54767995.zip": {
+    "status": "ok",
+    "rows": 4619,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-09-07_H21M01S55_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H00M17S35749997.zip": {
+    "status": "ok",
+    "rows": 4946,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H00M17S36_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H00M55S01698218.zip": {
+    "status": "ok",
+    "rows": 3700,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H00M55S02_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-09-07_H21M03S24823792.zip": {
+    "status": "ok",
+    "rows": 5317,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-09-07_H21M03S25_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-09-07_H22M16S24518531.zip": {
+    "status": "ok",
+    "rows": 4774,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-09-07_H22M16S24_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H01M52S56088544.zip": {
+    "status": "ok",
+    "rows": 5073,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H01M52S56_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H02M13S28415860.zip": {
+    "status": "ok",
+    "rows": 5824,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H02M13S28_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-09-07_H22M18S14996947.zip": {
+    "status": "ok",
+    "rows": 4999,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-09-07_H22M18S15_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H01M45S45032240.zip": {
+    "status": "ok",
+    "rows": 8107,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H01M45S45_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H02M09S37147717.zip": {
+    "status": "ok",
+    "rows": 6667,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H02M09S37_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-09-07_H21M04S35335552.zip": {
+    "status": "ok",
+    "rows": 7030,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-09-07_H21M04S35_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H01M46S54179338.zip": {
+    "status": "ok",
+    "rows": 6788,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H01M46S54_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H01M48S28181955.zip": {
+    "status": "ok",
+    "rows": 6866,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H01M48S28_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-09-07_H22M20S05447360.zip": {
+    "status": "ok",
+    "rows": 7187,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-09-07_H22M20S05_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H00M26S52424592.zip": {
+    "status": "ok",
+    "rows": 9068,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H00M26S53_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H01M50S23190889.zip": {
+    "status": "ok",
+    "rows": 9015,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H01M50S23_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H02M04S00659799.zip": {
+    "status": "ok",
+    "rows": 10222,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H02M04S00_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H00M19S38449358.zip": {
+    "status": "ok",
+    "rows": 9934,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H00M19S38_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H01M04S55387123.zip": {
+    "status": "ok",
+    "rows": 10518,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H01M04S55_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H02M05S31278236.zip": {
+    "status": "ok",
+    "rows": 10926,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H02M05S31_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H01M20S32685200.zip": {
+    "status": "ok",
+    "rows": 10048,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H01M20S32_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H01M40S09395433.zip": {
+    "status": "ok",
+    "rows": 14464,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H01M40S09_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H01M42S00502111.zip": {
+    "status": "ok",
+    "rows": 15655,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H01M42S00_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H00M21S50932708.zip": {
+    "status": "ok",
+    "rows": 12518,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H00M21S51_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H01M07S07491325.zip": {
+    "status": "ok",
+    "rows": 13750,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H01M07S07_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H01M10S23275910.zip": {
+    "status": "ok",
+    "rows": 14359,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H01M10S23_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H02M07S23799006.zip": {
+    "status": "ok",
+    "rows": 16347,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H02M07S24_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H01M00S27146748.zip": {
+    "status": "ok",
+    "rows": 16066,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H01M00S27_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H00M58S24612392.zip": {
+    "status": "ok",
+    "rows": 16016,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H00M58S24_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H01M28S10393251.zip": {
+    "status": "ok",
+    "rows": 21947,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H01M28S10_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H01M43S31466348.zip": {
+    "status": "ok",
+    "rows": 24796,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H01M43S31_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H01M33S58958505.zip": {
+    "status": "ok",
+    "rows": 22741,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H01M33S59_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H01M25S37926795.zip": {
+    "status": "ok",
+    "rows": 23950,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H01M25S38_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-09-07_H22M07S25048235.zip": {
+    "status": "ok",
+    "rows": 19936,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-09-07_H22M07S25_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H01M54S26544422.zip": {
+    "status": "ok",
+    "rows": 25500,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H01M54S26_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H01M56S18296051.zip": {
+    "status": "ok",
+    "rows": 26164,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H01M56S18_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H02M01S32582605.zip": {
+    "status": "ok",
+    "rows": 26621,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H02M01S33_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H01M02S19326890.zip": {
+    "status": "ok",
+    "rows": 22696,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H01M02S19_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H00M23S43350271.zip": {
+    "status": "ok",
+    "rows": 27767,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H00M23S43_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-08-20_H01M30S23965699.zip": {
+    "status": "ok",
+    "rows": 30433,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-08-20_H01M30S24_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-09-07_H22M13S49891066.zip": {
+    "status": "ok",
+    "rows": 32283,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-09-07_H22M13S50_1.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-09-07_H21M22S32575464.zip": {
+    "status": "ok",
+    "rows": 1006074,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-09-07_H21M22S32_1.parquet",
+      "All_Contracts_PrimeTransactions_2026-09-07_H21M22S32_2.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-09-07_H21M12S07138816.zip": {
+    "status": "ok",
+    "rows": 1052312,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-09-07_H21M12S07_1.parquet",
+      "All_Contracts_PrimeTransactions_2026-09-07_H21M12S07_2.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-09-07_H21M06S54443992.zip": {
+    "status": "ok",
+    "rows": 1141961,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-09-07_H21M06S54_1.parquet",
+      "All_Contracts_PrimeTransactions_2026-09-07_H21M06S54_2.parquet"
+    ]
+  },
+  "All_PrimeTransactions_2026-09-07_H21M17S19850372.zip": {
+    "status": "ok",
+    "rows": 1177226,
+    "parts": [
+      "All_Contracts_PrimeTransactions_2026-09-07_H21M17S20_1.parquet",
+      "All_Contracts_PrimeTransactions_2026-09-07_H21M17S20_2.parquet"
+    ]
+  }
+}

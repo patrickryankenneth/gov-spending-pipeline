@@ -5,8 +5,11 @@ Resumable (skips files already on disk) and rate-limited to be polite to the API
 Run: gov-spending-bulk
 (after `pip install -e .` from the repo root)
 """
+import argparse
+import hashlib
 import json
 import time
+import zipfile
 from pathlib import Path
 
 import requests
@@ -23,6 +26,28 @@ ARCHIVE_DIR = DATA_DIR.parent / "raw_test_archive"
 # hammering the generator endpoint back-to-back for 100+ agencies is a good
 # way to get throttled or start seeing stalled generations.
 REQUEST_DELAY_SECONDS = 5
+METRICS_PATH = DATA_DIR / "metrics.jsonl"
+
+
+def log_metric(**fields):
+    """Append one JSON line per attempt; this is the pipeline's first telemetry."""
+    METRICS_PATH.parent.mkdir(parents=True, exist_ok=True)
+    with METRICS_PATH.open("a") as f:
+        f.write(json.dumps({"ts": time.time(), **fields}) + "\n")
+
+
+def verify_zip(path):
+    """Return (bytes, sha256). Raises if the zip is corrupt, and deletes it."""
+    h = hashlib.sha256()
+    with path.open("rb") as f:
+        for chunk in iter(lambda: f.read(1 << 20), b""):
+            h.update(chunk)
+    with zipfile.ZipFile(path) as zf:
+        bad = zf.testzip()
+    if bad:
+        path.unlink(missing_ok=True)
+        raise RuntimeError(f"corrupt zip member {bad}")
+    return path.stat().st_size, h.hexdigest()
 
 
 def get_toptier_agencies():
@@ -91,19 +116,27 @@ def run_bulk(start_year, end_year, agency_filter=None, limit_agencies=None):
                 print(f"skip (already done): {key}")
                 continue
 
+            t0 = time.time()
             try:
                 result = request_download(toptier_name, toptier_name, start_date, end_date, CONTRACT_TYPES)
                 final = poll_status(result["status_url"])
                 dest = DATA_DIR / result["file_name"]
                 download_file(result["file_url"], dest)
+                nbytes, sha = verify_zip(dest)
                 manifest[key] = {
                     "status": "ok",
                     "file": dest.name,
                     "rows": final.get("total_rows"),
+                    "bytes": nbytes,
+                    "sha256": sha,
                 }
+                log_metric(key=key, status="ok", seconds=round(time.time() - t0, 1),
+                           bytes=nbytes, rows=final.get("total_rows"))
             except Exception as e:
                 print(f"  FAILED {key}: {e}")
                 manifest[key] = {"status": "failed", "error": str(e)}
+                log_metric(key=key, status="failed", seconds=round(time.time() - t0, 1),
+                           err=type(e).__name__, msg=str(e)[:200])
 
             save_manifest(manifest)  # save after every attempt, so a crash doesn't lose progress
             time.sleep(REQUEST_DELAY_SECONDS)
@@ -115,11 +148,16 @@ def main():
     # Target the top N agencies by budget authority instead of walking the
     # list alphabetically -- avoids burning requests on near-dormant boards
     # and commissions with 0-14 rows/quarter.
-    top = get_top_agencies(n=20)
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--start", type=int, default=2023)
+    ap.add_argument("--end", type=int, default=2023)
+    ap.add_argument("--top", type=int, default=20, help="top N agencies by budget authority")
+    args = ap.parse_args()
+    top = get_top_agencies(n=args.top)
     top_names = {a["agency_name"] for a in top}
 
     # Start with one year on the top 20 to sanity-check volume/timing first:
-    run_bulk(start_year=2023, end_year=2023,
+    run_bulk(start_year=args.start, end_year=args.end,
              agency_filter=lambda a: a["agency_name"] in top_names)
 
     # Once that looks right, widen the year range for the real pull, e.g.:

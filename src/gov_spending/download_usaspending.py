@@ -36,7 +36,7 @@ def request_download(agency_name, toptier_name, start_date, end_date, award_type
     return resp.json()
 
 
-def poll_status(status_url, poll_interval=20, max_wait_seconds=1800, stall_after_seconds=None):
+def poll_status(status_url, poll_interval=20, max_wait_seconds=14400, stall_after_seconds=None):
     """
     Poll until finished/failed.
     - max_wait_seconds: hard cap, raises TimeoutError if exceeded. Raised to
@@ -50,6 +50,8 @@ def poll_status(status_url, poll_interval=20, max_wait_seconds=1800, stall_after
       if you separately confirm the API starts reporting partial rows.
     """
     start = time.monotonic()
+    last_state, last_print = None, -1e9
+    interval = poll_interval
 
     while True:
         elapsed = time.monotonic() - start
@@ -63,7 +65,9 @@ def poll_status(status_url, poll_interval=20, max_wait_seconds=1800, stall_after
         rows = data.get("total_rows")
         size = data.get("total_size")
         server_elapsed = data.get("seconds_elapsed")
-        print(f"  [{elapsed:5.0f}s, server:{server_elapsed}] status: {state} ({rows or '?'} rows, {size or '?'} bytes)")
+        if state != last_state or elapsed - last_print >= 300:
+            print(f"  [{elapsed:5.0f}s, server:{server_elapsed}] status: {state} ({rows or '?'} rows, {size or '?'} bytes)")
+            last_state, last_print = state, elapsed
 
         if state == "finished":
             return data
@@ -74,7 +78,8 @@ def poll_status(status_url, poll_interval=20, max_wait_seconds=1800, stall_after
             # only meaningful if you've confirmed partial row reporting for this endpoint
             pass
 
-        time.sleep(poll_interval)
+        time.sleep(interval)
+        interval = min(interval + 10, 60)
 
 def download_file(file_url, dest_path, chunk_size=1 << 20):
     dest_path.parent.mkdir(parents=True, exist_ok=True)

@@ -74,6 +74,16 @@ if __name__ == "__main__":
     sql(BUILD)
     print("wrote", OUT)
     q = f"read_parquet('{OUT}')"
+    import json, time
+    src = sql("SELECT count(*), sum(federal_action_obligation) FROM {P}").fetchone()
+    out = sql(f"SELECT count(*), sum(obligation) FROM {q}").fetchone()
+    ok = src[0] == out[0] and src[1] == out[1]
+    with open("data/raw/metrics.jsonl", "a") as f:
+        f.write(json.dumps({"ts": time.time(), "key": "clean_tieout",
+                            "status": "ok" if ok else "failed",
+                            "rows_src": src[0], "rows_clean": out[0],
+                            "usd_src": float(src[1]), "usd_clean": float(out[1])}) + "\n")
+    assert ok, f"tie-out failed: {src} vs {out}"
     show("row + dollar tie-out vs source", f"""
       SELECT 'source' AS k, count(*) AS n, round(sum(federal_action_obligation)/1e9,2) AS b FROM {{P}}
       UNION ALL SELECT 'clean', count(*), round(sum(obligation)/1e9,2) FROM {q}""")

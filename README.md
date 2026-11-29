@@ -21,3 +21,12 @@ Python, `requests`. Rate-limited and resumable by design — a politeness delay 
 ## Status
 
 Not a published package (unlike `alpine-fleet` and `python-wheels`, which ship to PyPI) — this is pipeline/data-engineering material, built to demonstrate handling real volume rather than to be installed or used by others.
+## Data notes
+
+- Baseline (calendar year 2023, all downloaded agencies): 6,481,466 rows, $739.63B net obligations.
+  `clean.py` asserts that the clean table ties out to the source rows and dollars on every build.
+- Dollars are net of de-obligations, so totals tie to USAspending.
+- `parent_set_aside` is a proxy: it is the set-aside value of the parent vehicle (IDV), used when the order has none.
+  `set_aside_source` shows which rows are `own`, `parent`, `standalone` or `unresolved`.
+- USAspending fiscal-year labels split the 2023 calendar-year download into FY2023 (Jan-Sep) and FY2024 (Oct-Dec).
+  Charts use calendar months.
